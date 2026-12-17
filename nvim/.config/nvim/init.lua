@@ -67,8 +67,6 @@ vim.opt.laststatus = 2 -- pairs with lualine globalstatus = false
 vim.opt.pumheight = 10
 vim.opt.pumblend = 10
 vim.opt.winblend = 0
-vim.opt.conceallevel = 2 -- obsidian requirement
-vim.opt.concealcursor = ""
 vim.opt.synmaxcol = 300
 vim.opt.fillchars = { eob = " " } -- hide "~" on empty lines
 
