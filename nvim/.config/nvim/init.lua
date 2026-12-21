@@ -375,6 +375,8 @@ local function load_nvim_tree()
 		},
 		filters = {
 			dotfiles = false,
+			git_ignored = false,
+			custom = { "^node_modules$", "wp-content/uploads$", "sites/[^/]*/files$" },
 		},
 		renderer = {
 			group_empty = true,
